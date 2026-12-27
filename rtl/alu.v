@@ -63,7 +63,7 @@ assign sll = a << b[4:0];
 
 // arith out
 assign arithout = (aluop[1:0] == 2'b00) ? addout :
-                  (aluop[1:0] == 2'b01) ? sll :
+                  (aluop[1:0] == 2'b01) ? (aluop[3] ? shift_right : sll) :
                   sltu_slt;
 // final out
 assign result = (aluop[2]) ? logicout : arithout;
