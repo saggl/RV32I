@@ -42,3 +42,7 @@ The [load/store testbench](tb/loadstoreunit_tb.v) exercises that unit in isolati
 
 With Verilator installed, run `make lint` to check the RTL. With cocotb
 installed as well, run `make test-verilator` for the processor test.
+
+## Support
+
+If you find this project useful, you can [support my open-source work through GitHub Sponsors](https://github.com/sponsors/saggl).
